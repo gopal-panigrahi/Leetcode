@@ -1,12 +1,11 @@
-
 public class Solution {
     public int RemoveDuplicates(int[] nums) {
-        int currIndex = 0;
+        int pointer = 0;
         for(int i = 1; i < nums.Length; i++) {
-            if(nums[currIndex] != nums[i]) {
-                nums[++currIndex] = nums[i];
+            if(nums[pointer] != nums[i]) {
+                nums[++pointer] = nums[i];
             }
         }
-        return currIndex+1;
+        return pointer + 1;
     }
 }
