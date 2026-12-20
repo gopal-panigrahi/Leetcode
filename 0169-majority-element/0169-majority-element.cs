@@ -11,7 +11,6 @@ public class Solution {
                     votes = 1;
                 }
             }
-            Console.WriteLine(nums[i] + "," + nums[current]);
         }
         return nums[current];
     }
