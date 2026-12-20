@@ -1,20 +1,21 @@
 public class Solution {
     public void Merge(int[] nums1, int m, int[] nums2, int n) {
-        int index = m + n - 1;
-        m--;
-        n--;
-        while(m >= 0 && n >= 0) {
-            if(nums1[m] > nums2[n]) {
-                nums1[index--] = nums1[m--];
+
+        int n1 = m - 1, n2 = n - 1;
+        int i = m + n - 1;
+        while(n1 >= 0 && n2 >= 0) {
+            if(nums1[n1] > nums2[n2]) {
+                nums1[i--] = nums1[n1--];
             } else {
-                nums1[index--] = nums2[n--];
+                nums1[i--] = nums2[n2--];
             }
         }
-        while(m >= 0) {
-            nums1[index--] = nums1[m--];
+
+        while(n1 >= 0) {
+            nums1[i--] = nums1[n1--];
         }
-        while(n >= 0) {
-            nums1[index--] = nums2[n--];
+        while(n2 >= 0) {
+            nums1[i--] = nums2[n2--];
         }
     }
 }
