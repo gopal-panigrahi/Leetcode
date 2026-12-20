@@ -291,4 +291,8 @@ Leetcode Practice
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/gopal-panigrahi/Leetcode/tree/master/0797-all-paths-from-source-to-target) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gopal-panigrahi/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/gopal-panigrahi/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
